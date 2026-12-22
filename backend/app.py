@@ -23,7 +23,7 @@ def health_check():
     try:
         with timeout(2):
             client.admin.command("ping")
-        response = jsonify({"status": "healthy", "database": "available"})
+        response = jsonify({"status": "healthyyyyy", "database": "availableeeee"})
         status_code = 200
     except PyMongoError:
         response = jsonify({"status": "unhealthy", "database": "unavailable"})
