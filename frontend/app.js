@@ -7,7 +7,7 @@ const app = express();
 function healthCheck(req, res) {
   res.set("Cache-Control", "no-store");
   res.status(200).json({
-    status: "ok",
+    status: "ok jenkins",
     uptime: process.uptime(),
     timestamp: new Date().toISOString(),
   });
